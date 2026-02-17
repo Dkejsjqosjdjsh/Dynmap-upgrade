@@ -1,0 +1,10 @@
+name: DynmapUpgrade
+version: 1.0.0
+main: com.manus.dynmapupgrade.DynmapUpgrade
+api-version: 1.20
+depend: [dynmap]
+commands:
+  dynmapip:
+    description: 自動偵測並顯示 Dynmap 的外部 IP 與端口
+    usage: /dynmapip
+    aliases: [dip]
